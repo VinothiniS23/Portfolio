@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vinothini S | Portfolio</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+overflow-x:hidden;
+}
+
+.navbar{
+background:rgba(15,23,42,.85);
+backdrop-filter:blur(10px);
+}
+
+.navbar-brand{
+font-size:28px;
+font-weight:700;
+color:#38bdf8 !important;
+}
+
+.nav-link{
+color:white !important;
+margin-left:15px;
+}
+
+.nav-link:hover{
+color:#38bdf8 !important;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+padding-top:100px;
+}
+
+.hero h1{
+font-size:70px;
+font-weight:700;
+}
+
+.hero span{
+color:#38bdf8;
+}
+
+.hero p{
+font-size:18px;
+margin:20px 0;
+}
+
+.profile-container{
+position:relative;
+display:inline-block;
+}
+
+.profile-img{
+width:380px;
+height:500px;
+object-fit:cover;
+border-radius:25px;
+border:4px solid rgba(255,255,255,.15);
+position:relative;
+z-index:2;
+box-shadow:0 20px 40px rgba(0,0,0,.4);
+transition:.5s;
+}
+
+.profile-img:hover{
+transform:translateY(-10px);
+}
+
+.glow{
+position:absolute;
+width:400px;
+height:400px;
+background:linear-gradient(
+45deg,
+#38bdf8,
+#6366f1,
+#ec4899
+);
+filter:blur(90px);
+border-radius:50%;
+top:40px;
+left:-20px;
+opacity:.7;
+animation:float 5s infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-25px);}
+100%{transform:translateY(0);}
+}
+
+.social a{
+color:white;
+font-size:28px;
+margin-right:20px;
+transition:.3s;
+}
+
+.social a:hover{
+color:#38bdf8;
+}
+
+.section-title{
+font-size:42px;
+font-weight:700;
+margin-bottom:40px;
+text-align:center;
+}
+
+.glass{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(15px);
+border-radius:20px;
+padding:30px;
+border:1px solid rgba(255,255,255,.1);
+}
+
+.skills{
+padding:100px 0;
+}
+
+.skill-card{
+background:rgba(255,255,255,.08);
+padding:25px;
+border-radius:20px;
+text-align:center;
+transition:.4s;
+height:100%;
+}
+
+.skill-card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #38bdf8;
+}
+
+.skill-card i{
+font-size:40px;
+margin-bottom:15px;
+color:#38bdf8;
+}
+
+.projects{
+padding:100px 0;
+}
+
+.project-card{
+background:rgba(255,255,255,.08);
+padding:25px;
+border-radius:20px;
+height:100%;
+transition:.4s;
+}
+
+.project-card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #38bdf8;
+}
+
+.timeline{
+position:relative;
+padding-left:30px;
+border-left:3px solid #38bdf8;
+}
+
+.timeline-item{
+margin-bottom:30px;
+}
+
+.timeline-item h5{
+color:#38bdf8;
+}
+
+.cert-card{
+background:rgba(255,255,255,.08);
+padding:20px;
+border-radius:15px;
+text-align:center;
+height:100%;
+}
+
+.contact{
+padding:100px 0;
+text-align:center;
+}
+
+.footer{
+padding:20px;
+text-align:center;
+background:#020617;
+}
+
+#typing{
+color:#38bdf8;
+height:50px;
+}
+
+.btn-custom{
+background:#38bdf8;
+color:white;
+padding:12px 25px;
+border-radius:10px;
+text-decoration:none;
+font-weight:600;
+}
+
+.btn-custom:hover{
+background:#0ea5e9;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:45px;
+}
+
+.profile-img{
+width:280px;
+height:380px;
+margin-top:30px;
+}
+
+.glow{
+width:280px;
+height:280px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+
+<a class="navbar-brand" href="#">
+Vinothini S
+</a>
+
+<button class="navbar-toggler"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#about">About</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#education">Education</a>
+</li>
+
+
+<li class="nav-item">
+<a class="nav-link" href="#skills">Skills</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#projects">Projects</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#internship">Internship</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#certifications">Certifications</a>
+</li>
+
+
+<li class="nav-item">
+<a class="nav-link" href="#languages">Languages</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#contact">Contact</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+</nav>
+
+<section class="hero">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+
+<h4>Hello 👋 I'm</h4>
+
+<h1>
+<span>VINOTHINI</span> S
+</h1>
+
+<h3 id="typing"></h3>
+
+<p>
+Aspiring Software Engineer | Web Developer |
+Full Stack Developer | AI Enthusiast
+</p>
+
+<a href="Resume.pdf"
+download
+class="btn-custom">
+Download Resume
+</a>
+
+<div class="social mt-4">
+
+<a href="https://github.com/VinothiniS23"
+target="_blank"
+title="GitHub">
+
+<i class="fab fa-github"></i>
+
+</a>
+
+<a href="https://www.linkedin.com/in/vinothini-s-04a51332b/"
+target="_blank"
+title="LinkedIn">
+
+<i class="fab fa-linkedin"></i>
+
+</a>
+
+<a href="mailto:23cs122@drngpit.ac.in" title="Email">
+    <i class="fas fa-envelope"></i>
+</a>
+
+
+
+</div>
+
+</div>
+
+<div class="col-lg-6 text-center">
+
+<div class="profile-container">
+
+<div class="glow"></div>
+
+<img src="vinai.png"
+class="profile-img">
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="about" class="container py-5">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="glass">
+
+<p>
+I am a Final Year Computer Science and Engineering student at
+Dr. N.G.P Institute of Technology with a CGPA of 8.61.
+
+I am passionate about Web Development, Artificial Intelligence,
+Full Stack Development, and Data Structures & Algorithms.
+I enjoy building innovative projects, solving coding challenges,
+and continuously enhancing my technical skills.
+
+My goal is to become a Software Engineer and develop impactful,
+real-world solutions through technology and innovation.
+</p>
+
+</div>
+
+</section>
+
+<section id="education" class="container py-5">
+
+    <h2 class="section-title">Education</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <h5>B.E Computer Science and Engineering</h5>
+            <p>
+                Dr. N.G.P Institute of Technology, Coimbatore<br>
+                2023 - 2027<br>
+                CGPA: 8.61
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h5>Higher Secondary Education (HSC)</h5>
+            <p>
+                PKP Swamy Matric Higher Secondary School<br>
+                2023<br>
+                Percentage: 86.8%
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h5>Secondary School Leaving Certificate (SSLC)</h5>
+            <p>
+                PKP Swamy Matric Higher Secondary School<br>
+                2021
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="skills" class="skills">
+
+<div class="container">
+
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="row g-4">
+
+<div class="col-md-3">
+<div class="skill-card">
+<i class="fab fa-java"></i>
+<h5>Java</h5>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="skill-card">
+<i class="fab fa-python"></i>
+<h5>Python</h5>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="skill-card">
+<i class="fab fa-html5"></i>
+<h5>HTML/CSS</h5>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="skill-card">
+<i class="fab fa-js"></i>
+<h5>JavaScript</h5>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="skill-card">
+<i class="fas fa-database"></i>
+<h5>SQL</h5>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="skill-card">
+<i class="fab fa-git-alt"></i>
+<h5>Git</h5>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="skill-card">
+<i class="fab fa-github"></i>
+<h5>GitHub</h5>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="skill-card">
+<i class="fas fa-code"></i>
+<h5>DSA</h5>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="projects" class="projects">
+
+<div class="container">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="project-card">
+<h4>🔥 Fire Fighting Robot</h4>
+<p>
+Arduino-based autonomous robot
+to detect and extinguish fire.
+</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="project-card">
+<h4>🤖 Instagram Sentiment Analysis</h4>
+<p>
+Machine Learning and NLP model
+to analyze Instagram comments.
+</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="project-card">
+<h4>🦟 Mosquito Detection System</h4>
+<p>
+AI and IoT-based monitoring
+system using image processing.
+</p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="internship" class="container py-5">
+
+<h2 class="section-title">Internship</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h5>Mist Software Solutions</h5>
+<p>
+Web Development Intern - 2025
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="certifications" class="container py-5">
+
+<h2 class="section-title">Certifications</h2>
+
+<div class="row g-4">
+
+<div class="col-md-3">
+<div class="cert-card">
+NPTEL-IoT (Elite + Silver)
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="cert-card">
+NPTEL - Cloud Computing
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="cert-card">
+GUVI, Learnathon
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="cert-card">
+IoT with AI Bootcamp
+</div>
+</div>
+
+</div>
+
+</section>
+<section id="Co-Curricular Activities" class="container py-5">
+
+    <h2 class="section-title">Co-Curricular Activities</h2>
+
+    <div class="glass">
+
+        <ul>
+            <li>Participated in 24-Hour Hackathon</li>
+            <li>Presented technical papers in symposiums</li>
+            <li>Attended technical workshops and seminars</li>
+        </ul>
+
+    </div>
+
+</section>
+
+<section id="languages" class="container py-5">
+
+    <h2 class="section-title">Languages</h2>
+
+    <div class="row justify-content-center g-4">
+
+        <div class="col-md-3">
+            <div class="cert-card text-center">
+                <h4>🗣 Tamil</h4>
+                <p>Native Proficiency</p>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="cert-card text-center">
+                <h4>🗣 English</h4>
+                <p>Professional Proficiency</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section id="contact" class="contact">
+
+<div class="container">
+
+<h2 class="section-title">Contact Me</h2>
+
+<p>📧 23cs122@drngpit.ac.in</p>
+
+<p>📱 +91 9344773421</p>
+
+<p>📍 Namakkal, Tamil Nadu, India</p>
+
+</div>
+
+</section>
+
+<div class="footer">
+© 2026 Vinothini S | Portfolio
+</div>
+
+<script>
+
+const text=[
+"Web Developer",
+"Java Programmer",
+"AI Enthusiast",
+"Problem Solver"
+];
+
+let i=0;
+let j=0;
+let current="";
+let deleting=false;
+
+function type(){
+
+current=text[i];
+
+document.getElementById("typing").innerHTML=
+current.substring(0,j);
+
+if(!deleting){
+
+j++;
+
+if(j>current.length){
+deleting=true;
+setTimeout(type,1000);
+return;
+}
+
+}else{
+
+j--;
+
+if(j===0){
+deleting=false;
+i=(i+1)%text.length;
+}
+
+}
+
+setTimeout(type,120);
+
+}
+
+type();
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
